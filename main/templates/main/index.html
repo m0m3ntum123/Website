@@ -1,0 +1,1767 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Philosophy Library - Timeless Wisdom &amp; Profound Thoughts</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      box-sizing: border-box;
+      font-family: 'Georgia', 'Times New Roman', serif;
+      line-height: 1.8;
+      color: #2c2c2c;
+      background: #f9f7f4;
+      height: 100%;
+    }
+
+    html {
+      height: 100%;
+      scroll-behavior: smooth;
+    }
+
+    /* Header Navigation */
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      padding: 2rem 0;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 3rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .site-title {
+      color: #f0e6d2;
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-decoration: none;
+      font-family: 'Garamond', 'Georgia', serif;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 3rem;
+    }
+
+    nav a {
+      color: #e8dcc4;
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      position: relative;
+      padding: 0.5rem 0;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #c9a961;
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #c9a961;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(26, 26, 46, 0.85), rgba(15, 52, 96, 0.85)),
+                  url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%231a1a2e" width="1200" height="600"/><path fill="%230f3460" d="M0 300L50 283.3C100 266.7 200 233.3 300 225C400 216.7 500 233.3 600 241.7C700 250 800 250 900 233.3C1000 216.7 1100 183.3 1150 166.7L1200 150V600H1150C1100 600 1000 600 900 600C800 600 700 600 600 600C500 600 400 600 300 600C200 600 100 600 50 600H0V300Z"/></svg>');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      padding: 10rem 3rem;
+      text-align: center;
+      color: #f0e6d2;
+      position: relative;
+      min-height: 85%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-content {
+      max-width: 900px;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    .hero h1 {
+      font-size: 4.5rem;
+      margin-bottom: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7);
+      line-height: 1.2;
+      font-family: 'Garamond', 'Georgia', serif;
+    }
+
+    .hero-subtitle {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      color: #c9a961;
+      font-style: italic;
+      letter-spacing: 1px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      line-height: 2;
+      margin-bottom: 3rem;
+      color: #e8dcc4;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      padding: 1.3rem 3rem;
+      background: linear-gradient(135deg, #c9a961 0%, #b8935a 100%);
+      color: #1a1a2e;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+      box-shadow: 0 6px 20px rgba(201, 169, 97, 0.4);
+      transition: all 0.3s ease;
+      border: 2px solid transparent;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(201, 169, 97, 0.6);
+      background: linear-gradient(135deg, #d4b56d 0%, #c9a961 100%);
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      padding: 1.3rem 3rem;
+      background: transparent;
+      color: #c9a961;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+      border: 2px solid #c9a961;
+      transition: all 0.3s ease;
+    }
+
+    .btn-secondary:hover {
+      background: #c9a961;
+      color: #1a1a2e;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(201, 169, 97, 0.4);
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Quote Banner */
+    .quote-banner {
+      background: linear-gradient(135deg, #c9a961 0%, #b8935a 100%);
+      padding: 4rem 3rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .quote-banner::before,
+    .quote-banner::after {
+      content: '"';
+      position: absolute;
+      font-size: 15rem;
+      color: rgba(26, 26, 46, 0.1);
+      font-family: Georgia, serif;
+      font-weight: bold;
+    }
+
+    .quote-banner::before {
+      top: -3rem;
+      left: 2rem;
+    }
+
+    .quote-banner::after {
+      bottom: -3rem;
+      right: 2rem;
+      content: '"';
+    }
+
+    .quote-text {
+      font-size: 2rem;
+      color: #1a1a2e;
+      font-style: italic;
+      max-width: 900px;
+      margin: 0 auto 1.5rem;
+      line-height: 1.6;
+      position: relative;
+      z-index: 1;
+      font-weight: 500;
+    }
+
+    .quote-author {
+      font-size: 1.3rem;
+      color: #16213e;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    /* Section Styling */
+    section {
+      padding: 6rem 3rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 3rem;
+      text-align: center;
+      margin-bottom: 1rem;
+      color: #1a1a2e;
+      font-weight: 700;
+      letter-spacing: 2px;
+      position: relative;
+      padding-bottom: 1.5rem;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 4px;
+      background: linear-gradient(90deg, #c9a961 0%, #b8935a 100%);
+      border-radius: 2px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      font-size: 1.3rem;
+      color: #666;
+      margin-bottom: 4rem;
+      font-style: italic;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Philosophy Schools Grid */
+    .schools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 3rem;
+      margin-top: 3rem;
+    }
+
+    .school-card {
+      background: white;
+      border-radius: 12px;
+      padding: 3rem;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+      transition: all 0.4s ease;
+      border-top: 5px solid #c9a961;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .school-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(201, 169, 97, 0.05) 0%, rgba(184, 147, 90, 0.05) 100%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .school-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+    }
+
+    .school-card:hover::before {
+      opacity: 1;
+    }
+
+    .school-icon {
+      font-size: 4rem;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+
+    .school-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: #1a1a2e;
+      font-weight: 700;
+    }
+
+    .school-origin {
+      font-size: 1rem;
+      color: #c9a961;
+      margin-bottom: 1.5rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .school-card p {
+      color: #555;
+      line-height: 1.9;
+      font-size: 1.05rem;
+    }
+
+    .school-principles {
+      margin-top: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #e0e0e0;
+    }
+
+    .school-principles h4 {
+      font-size: 1.1rem;
+      color: #1a1a2e;
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+
+    .school-principles ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .school-principles li {
+      padding-left: 1.5rem;
+      position: relative;
+      margin-bottom: 0.5rem;
+      color: #666;
+    }
+
+    .school-principles li::before {
+      content: '◆';
+      position: absolute;
+      left: 0;
+      color: #c9a961;
+      font-size: 0.8rem;
+    }
+
+    /* Books Section */
+    .books-section {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: #f0e6d2;
+      padding: 6rem 3rem;
+      margin: 0;
+      max-width: 100%;
+    }
+
+    .books-section .section-title {
+      color: #f0e6d2;
+    }
+
+    .books-section .section-subtitle {
+      color: #c9a961;
+    }
+
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 3rem;
+      margin-top: 3rem;
+    }
+
+    .book-card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 2.5rem;
+      border: 2px solid rgba(201, 169, 97, 0.3);
+      transition: all 0.4s ease;
+      position: relative;
+    }
+
+    .book-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      border-color: #c9a961;
+      box-shadow: 0 15px 50px rgba(201, 169, 97, 0.3);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .book-spine {
+      width: 80px;
+      height: 120px;
+      background: linear-gradient(135deg, #c9a961 0%, #b8935a 100%);
+      margin: 0 auto 2rem;
+      border-radius: 8px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+    }
+
+    .book-spine::before {
+      content: '';
+      position: absolute;
+      top: 10px;
+      left: 5px;
+      right: 5px;
+      height: 3px;
+      background: rgba(26, 26, 46, 0.3);
+      border-radius: 2px;
+    }
+
+    .book-spine::after {
+      content: '';
+      position: absolute;
+      bottom: 10px;
+      left: 5px;
+      right: 5px;
+      height: 3px;
+      background: rgba(26, 26, 46, 0.3);
+      border-radius: 2px;
+    }
+
+    .book-card h3 {
+      font-size: 1.7rem;
+      margin-bottom: 0.75rem;
+      color: #f0e6d2;
+      text-align: center;
+      font-weight: 700;
+    }
+
+    .book-author {
+      text-align: center;
+      font-size: 1.2rem;
+      color: #c9a961;
+      margin-bottom: 1.5rem;
+      font-style: italic;
+      font-weight: 600;
+    }
+
+    .book-year {
+      text-align: center;
+      font-size: 0.95rem;
+      color: #e8dcc4;
+      margin-bottom: 1.5rem;
+      letter-spacing: 1px;
+    }
+
+    .book-description {
+      color: #e8dcc4;
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+      text-align: justify;
+    }
+
+    .book-themes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+    }
+
+    .theme-tag {
+      background: rgba(201, 169, 97, 0.2);
+      color: #c9a961;
+      padding: 0.5rem 1.2rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid rgba(201, 169, 97, 0.4);
+    }
+
+    /* Philosophers Section */
+    .philosophers-section {
+      background: #f9f7f4;
+    }
+
+    .philosophers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 3rem;
+      margin-top: 3rem;
+    }
+
+    .philosopher-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+      transition: all 0.4s ease;
+    }
+
+    .philosopher-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+    }
+
+    .philosopher-header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      padding: 3rem 2.5rem;
+      text-align: center;
+      position: relative;
+    }
+
+    .philosopher-portrait {
+      width: 120px;
+      height: 120px;
+      background: linear-gradient(135deg, #c9a961 0%, #b8935a 100%);
+      border-radius: 50%;
+      margin: 0 auto 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      border: 5px solid rgba(201, 169, 97, 0.3);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .philosopher-header h3 {
+      font-size: 2rem;
+      color: #f0e6d2;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .philosopher-dates {
+      color: #c9a961;
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .philosopher-body {
+      padding: 2.5rem;
+    }
+
+    .philosopher-title {
+      font-size: 1.1rem;
+      color: #1a1a2e;
+      font-style: italic;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    .philosopher-bio {
+      color: #555;
+      line-height: 1.9;
+      margin-bottom: 2rem;
+      text-align: justify;
+    }
+
+    .philosopher-quote {
+      background: linear-gradient(135deg, rgba(201, 169, 97, 0.1) 0%, rgba(184, 147, 90, 0.1) 100%);
+      padding: 1.5rem;
+      border-left: 4px solid #c9a961;
+      border-radius: 8px;
+      font-style: italic;
+      color: #333;
+      line-height: 1.7;
+      position: relative;
+    }
+
+    .philosopher-quote::before {
+      content: '"';
+      font-size: 3rem;
+      color: #c9a961;
+      position: absolute;
+      top: -0.5rem;
+      left: 1rem;
+      opacity: 0.5;
+      font-family: Georgia, serif;
+    }
+
+    .philosopher-contributions {
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid #e0e0e0;
+    }
+
+    .philosopher-contributions h4 {
+      font-size: 1.2rem;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+
+    .contributions-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .contributions-list li {
+      padding-left: 1.8rem;
+      position: relative;
+      margin-bottom: 0.75rem;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    .contributions-list li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      color: #c9a961;
+      font-size: 1.2rem;
+    }
+
+    /* Concepts Section */
+    .concepts-section {
+      background: white;
+    }
+
+    .concepts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2.5rem;
+      margin-top: 3rem;
+    }
+
+    .concept-card {
+      background: linear-gradient(135deg, #f9f7f4 0%, #f0ebe3 100%);
+      border-radius: 12px;
+      padding: 2.5rem;
+      border: 2px solid #e0d5c7;
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .concept-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(201, 169, 97, 0.1) 0%, transparent 70%);
+      transform: rotate(45deg);
+      transition: all 0.6s ease;
+    }
+
+    .concept-card:hover {
+      transform: translateY(-8px);
+      border-color: #c9a961;
+      box-shadow: 0 12px 40px rgba(201, 169, 97, 0.25);
+    }
+
+    .concept-card:hover::before {
+      top: -30%;
+      right: -30%;
+    }
+
+    .concept-symbol {
+      font-size: 3.5rem;
+      text-align: center;
+      margin-bottom: 1.5rem;
+      filter: grayscale(30%);
+    }
+
+    .concept-card h3 {
+      font-size: 1.6rem;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+      text-align: center;
+      font-weight: 700;
+      position: relative;
+      z-index: 1;
+    }
+
+    .concept-definition {
+      color: #666;
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+      font-size: 1.05rem;
+      text-align: justify;
+      position: relative;
+      z-index: 1;
+    }
+
+    .concept-example {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      border-left: 4px solid #c9a961;
+      position: relative;
+      z-index: 1;
+    }
+
+    .concept-example strong {
+      color: #1a1a2e;
+      display: block;
+      margin-bottom: 0.5rem;
+      font-size: 1.05rem;
+    }
+
+    .concept-example p {
+      color: #555;
+      line-height: 1.7;
+      font-style: italic;
+    }
+
+    /* Timeline Section */
+    .timeline-section {
+      background: linear-gradient(135deg, #f9f7f4 0%, #f0ebe3 100%);
+      padding: 6rem 3rem;
+      margin: 0;
+      max-width: 100%;
+    }
+
+    .timeline {
+      max-width: 1000px;
+      margin: 3rem auto 0;
+      position: relative;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 4px;
+      height: 100%;
+      background: linear-gradient(180deg, #c9a961 0%, #b8935a 100%);
+      top: 0;
+    }
+
+    .timeline-item {
+      margin-bottom: 4rem;
+      position: relative;
+      width: 45%;
+    }
+
+    .timeline-item:nth-child(odd) {
+      margin-left: 0;
+      padding-right: 3rem;
+      text-align: right;
+    }
+
+    .timeline-item:nth-child(even) {
+      margin-left: 55%;
+      padding-left: 3rem;
+      text-align: left;
+    }
+
+    .timeline-content {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      border: 2px solid #e0d5c7;
+      position: relative;
+      transition: all 0.4s ease;
+    }
+
+    .timeline-content:hover {
+      border-color: #c9a961;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+      transform: scale(1.03);
+    }
+
+    .timeline-item:nth-child(odd) .timeline-content::after {
+      content: '';
+      position: absolute;
+      right: -12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 0;
+      height: 0;
+      border-top: 12px solid transparent;
+      border-bottom: 12px solid transparent;
+      border-left: 12px solid white;
+    }
+
+    .timeline-item:nth-child(even) .timeline-content::after {
+      content: '';
+      position: absolute;
+      left: -12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 0;
+      height: 0;
+      border-top: 12px solid transparent;
+      border-bottom: 12px solid transparent;
+      border-right: 12px solid white;
+    }
+
+    .timeline-marker {
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      background: #c9a961;
+      border: 4px solid white;
+      border-radius: 50%;
+      top: 50%;
+      transform: translateY(-50%);
+      box-shadow: 0 4px 12px rgba(201, 169, 97, 0.4);
+      z-index: 10;
+    }
+
+    .timeline-item:nth-child(odd) .timeline-marker {
+      right: -3rem;
+    }
+
+    .timeline-item:nth-child(even) .timeline-marker {
+      left: -3rem;
+    }
+
+    .timeline-date {
+      font-size: 1.4rem;
+      color: #c9a961;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      letter-spacing: 1px;
+    }
+
+    .timeline-title {
+      font-size: 1.5rem;
+      color: #1a1a2e;
+      margin-bottom: 0.75rem;
+      font-weight: 700;
+    }
+
+    .timeline-description {
+      color: #666;
+      line-height: 1.7;
+    }
+
+    /* Reading List Section */
+    .reading-section {
+      background: white;
+    }
+
+    .reading-categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2.5rem;
+      margin-top: 3rem;
+    }
+
+    .category-card {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      border-radius: 15px;
+      padding: 3rem;
+      color: #f0e6d2;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .category-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(201, 169, 97, 0.15) 0%, transparent 70%);
+      transition: all 0.6s ease;
+    }
+
+    .category-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    .category-card:hover::before {
+      top: -30%;
+      right: -30%;
+    }
+
+    .category-icon {
+      font-size: 4rem;
+      margin-bottom: 1.5rem;
+      display: block;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .category-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1.5rem;
+      color: #c9a961;
+      text-align: center;
+      font-weight: 700;
+      position: relative;
+      z-index: 1;
+    }
+
+    .book-list {
+      list-style: none;
+      padding: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .book-list li {
+      padding: 1rem 0;
+      border-bottom: 1px solid rgba(201, 169, 97, 0.2);
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .book-list li:last-child {
+      border-bottom: none;
+    }
+
+    .book-list li::before {
+      content: '📖';
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .book-list-content {
+      flex: 1;
+    }
+
+    .book-list strong {
+      color: #f0e6d2;
+      font-size: 1.1rem;
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .book-list em {
+      color: #c9a961;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, #1a1a2e 0%, #0f1419 100%);
+      color: #e8dcc4;
+      padding: 5rem 3rem 2rem;
+      margin: 0;
+      max-width: 100%;
+    }
+
+    .footer-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 4rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-about h3 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #c9a961;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .footer-about p {
+      color: #b8b8b8;
+      line-height: 1.8;
+      margin-bottom: 2rem;
+      font-size: 1.05rem;
+    }
+
+    .footer-quote {
+      font-style: italic;
+      color: #c9a961;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      padding-left: 1.5rem;
+      border-left: 3px solid #c9a961;
+    }
+
+    .footer-section h4 {
+      font-size: 1.3rem;
+      margin-bottom: 1.5rem;
+      color: #f0e6d2;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 1rem;
+    }
+
+    .footer-links a {
+      color: #b8b8b8;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .footer-links a::before {
+      content: '›';
+      color: #c9a961;
+      font-size: 1.3rem;
+      transition: transform 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: #c9a961;
+      padding-left: 0.5rem;
+    }
+
+    .footer-links a:hover::before {
+      transform: translateX(5px);
+    }
+
+    .footer-bottom {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding-top: 3rem;
+      border-top: 1px solid rgba(201, 169, 97, 0.2);
+      text-align: center;
+    }
+
+    .footer-bottom p {
+      color: #888;
+      font-size: 1rem;
+      line-height: 1.8;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 1200px) {
+      .hero h1 {
+        font-size: 3.5rem;
+      }
+
+      .schools-grid,
+      .books-grid,
+      .philosophers-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      }
+
+      .footer-content {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-container {
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+      }
+
+      .hero {
+        padding: 6rem 2rem;
+        min-height: auto;
+      }
+
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+
+      .hero-subtitle {
+        font-size: 1.3rem;
+      }
+
+      .hero p {
+        font-size: 1.1rem;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .btn-primary,
+      .btn-secondary {
+        width: 100%;
+        text-align: center;
+      }
+
+      section {
+        padding: 4rem 1.5rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+
+      .schools-grid,
+      .books-grid,
+      .philosophers-grid,
+      .concepts-grid,
+      .reading-categories {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline::before {
+        left: 30px;
+      }
+
+      .timeline-item,
+      .timeline-item:nth-child(odd),
+      .timeline-item:nth-child(even) {
+        width: 100%;
+        margin-left: 0;
+        padding-left: 80px;
+        padding-right: 0;
+        text-align: left;
+      }
+
+      .timeline-marker,
+      .timeline-item:nth-child(odd) .timeline-marker,
+      .timeline-item:nth-child(even) .timeline-marker {
+        left: 18px;
+        right: auto;
+      }
+
+      .timeline-content::after,
+      .timeline-item:nth-child(odd) .timeline-content::after {
+        left: -12px !important;
+        right: auto !important;
+        border-left: none !important;
+        border-right: 12px solid white !important;
+      }
+
+      .footer-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .quote-text {
+        font-size: 1.5rem;
+      }
+
+      .quote-banner::before,
+      .quote-banner::after {
+        font-size: 8rem;
+      }
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+ </head>
+ <body><!-- Header -->
+  <header>
+   <div class="header-container"><a href="#home" class="site-title">PHILOSOPHIA</a>
+    <nav>
+     <ul>
+      <li><a href="#schools">Schools</a></li>
+      <li><a href="#books">Books</a></li>
+      <li><a href="#thinkers">Thinkers</a></li>
+      <li><a href="#concepts">Concepts</a></li>
+      <li><a href="#timeline">History</a></li>
+      <li><a href="#reading">Reading List</a></li>
+      <li><a href="{% url 'home' %}">Home</a></li>
+      <li><a href="{% url 'register' %}">Register</a></li>
+     </ul>
+    </nav>
+   </div>
+  </header><!-- Hero Section -->
+  <section id="home" class="hero">
+   <div class="hero-content">
+    <h1>The Eternal Quest for Wisdom</h1>
+    <p class="hero-subtitle">"Philosophy is the art of living well"</p>
+    <p>Journey through centuries of profound thought, exploring the fundamental questions of existence, knowledge, ethics, and reality. Discover the timeless wisdom that continues to shape human understanding and illuminate the path to a meaningful life.</p>
+    <div class="hero-buttons"><a href="#schools" class="btn-primary">Explore Philosophy</a> <a href="#books" class="btn-secondary">Essential Readings</a>
+    </div>
+   </div>
+  </section><!-- Quote Banner -->
+  <div class="quote-banner">
+   <p class="quote-text">The unexamined life is not worth living</p>
+   <p class="quote-author">— Socrates, 469-399 BCE</p>
+  </div><!-- Philosophy Schools Section -->
+  <section id="schools">
+   <h2 class="section-title">Schools of Thought</h2>
+   <p class="section-subtitle">Major philosophical traditions that have shaped human thinking across civilizations</p>
+   <div class="schools-grid">
+    <article class="school-card"><span class="school-icon">🏛️</span>
+     <h3>Stoicism</h3>
+     <p class="school-origin">Ancient Greece &amp; Rome (3rd century BCE)</p>
+     <p>Stoicism teaches that virtue, reason, and living in accordance with nature lead to a good life. It emphasizes emotional resilience, self-control, and accepting what we cannot change while focusing our efforts on what lies within our control. The Stoics believed that destructive emotions result from errors in judgment, and that a wise person would be immune to misfortune.</p>
+     <div class="school-principles">
+      <h4>Core Principles:</h4>
+      <ul>
+       <li>Focus on what you can control</li>
+       <li>Practice virtue and wisdom</li>
+       <li>Accept fate with equanimity</li>
+       <li>Live according to nature and reason</li>
+      </ul>
+     </div>
+    </article>
+    <article class="school-card"><span class="school-icon">🌊</span>
+     <h3>Existentialism</h3>
+     <p class="school-origin">19th-20th Century Europe</p>
+     <p>Existentialism emphasizes individual existence, freedom, and choice. It asserts that humans define their own meaning in life, and try to make rational decisions despite existing in an irrational universe. This philosophy confronts the anxiety of human existence and the burden of absolute freedom, while celebrating authenticity and personal responsibility.</p>
+     <div class="school-principles">
+      <h4>Core Principles:</h4>
+      <ul>
+       <li>Existence precedes essence</li>
+       <li>Radical freedom and responsibility</li>
+       <li>Authenticity over conformity</li>
+       <li>Confronting existential anxiety</li>
+      </ul>
+     </div>
+    </article>
+    <article class="school-card"><span class="school-icon">☯️</span>
+     <h3>Taoism</h3>
+     <p class="school-origin">Ancient China (6th century BCE)</p>
+     <p>Taoism advocates living in harmony with the Tao (the Way), the fundamental nature of the universe. It emphasizes spontaneity, simplicity, and non-interference with the natural order. Through wu wei (effortless action) and embracing paradox, Taoists seek balance and unity with the eternal flow of existence.</p>
+     <div class="school-principles">
+      <h4>Core Principles:</h4>
+      <ul>
+       <li>Wu wei - effortless action</li>
+       <li>Harmony with nature's flow</li>
+       <li>Embracing simplicity and humility</li>
+       <li>Balance of opposing forces</li>
+      </ul>
+     </div>
+    </article>
+    <article class="school-card"><span class="school-icon">🧘</span>
+     <h3>Buddhism</h3>
+     <p class="school-origin">Ancient India (5th century BCE)</p>
+     <p>Buddhism teaches that suffering arises from attachment and craving, and that liberation comes through understanding the nature of reality and following the Eightfold Path. It emphasizes mindfulness, compassion, and the cultivation of wisdom to achieve enlightenment and freedom from the cycle of rebirth.</p>
+     <div class="school-principles">
+      <h4>Core Principles:</h4>
+      <ul>
+       <li>The Four Noble Truths</li>
+       <li>The Eightfold Path</li>
+       <li>Impermanence and non-self</li>
+       <li>Mindfulness and compassion</li>
+      </ul>
+     </div>
+    </article>
+    <article class="school-card"><span class="school-icon">💭</span>
+     <h3>Rationalism</h3>
+     <p class="school-origin">17th-18th Century Europe</p>
+     <p>Rationalism holds that reason is the primary source of knowledge, superior to sensory experience. Rationalists believe that significant truths about reality can be discovered through logical deduction and innate ideas. This school emphasizes the power of human intellect to understand the fundamental nature of the universe through pure thought.</p>
+     <div class="school-principles">
+      <h4>Core Principles:</h4>
+      <ul>
+       <li>Reason as primary knowledge source</li>
+       <li>Innate ideas and concepts</li>
+       <li>Deductive logical reasoning</li>
+       <li>Mathematical certainty in truth</li>
+      </ul>
+     </div>
+    </article>
+    <article class="school-card"><span class="school-icon">🔬</span>
+     <h3>Empiricism</h3>
+     <p class="school-origin">17th-18th Century Britain</p>
+     <p>Empiricism asserts that knowledge comes primarily from sensory experience rather than innate ideas or pure reason. Empiricists argue that the mind begins as a "blank slate" and that all knowledge is ultimately derived from observation and experiment. This approach laid the groundwork for the scientific method and modern scientific inquiry.</p>
+     <div class="school-principles">
+      <h4>Core Principles:</h4>
+      <ul>
+       <li>Experience as knowledge foundation</li>
+       <li>Observation and experimentation</li>
+       <li>Rejection of innate ideas</li>
+       <li>Inductive reasoning from particulars</li>
+      </ul>
+     </div>
+    </article>
+   </div>
+  </section><!-- Books Section -->
+  <section id="books" class="books-section">
+   <h2 class="section-title">Essential Philosophical Works</h2>
+   <p class="section-subtitle">Timeless texts that have profoundly influenced human thought and civilization</p>
+   <div class="books-grid">
+    <article class="book-card">
+     <div class="book-spine">
+      📜
+     </div>
+     <h3>Meditations</h3>
+     <p class="book-author">Marcus Aurelius</p>
+     <p class="book-year">Written circa 170-180 CE</p>
+     <p class="book-description">The private reflections of a Roman Emperor, offering practical wisdom on self-discipline, resilience, and living virtuously. These personal writings reveal Stoic philosophy applied to the challenges of leadership and life, emphasizing duty, rationality, and acceptance of fate.</p>
+     <div class="book-themes"><span class="theme-tag">Stoicism</span> <span class="theme-tag">Ethics</span> <span class="theme-tag">Self-discipline</span>
+     </div>
+    </article>
+    <article class="book-card">
+     <div class="book-spine">
+      🦉
+     </div>
+     <h3>The Republic</h3>
+     <p class="book-author">Plato</p>
+     <p class="book-year">Written circa 380 BCE</p>
+     <p class="book-description">A foundational work exploring justice, the ideal state, and the nature of the human soul. Through Socratic dialogue, Plato examines the proper ordering of the individual and society, introduces his Theory of Forms, and presents the famous Allegory of the Cave on the nature of reality and knowledge.</p>
+     <div class="book-themes"><span class="theme-tag">Political Philosophy</span> <span class="theme-tag">Justice</span> <span class="theme-tag">Metaphysics</span>
+     </div>
+    </article>
+    <article class="book-card">
+     <div class="book-spine">
+      ⚖️
+     </div>
+     <h3>Nicomachean Ethics</h3>
+     <p class="book-author">Aristotle</p>
+     <p class="book-year">Written circa 350 BCE</p>
+     <p class="book-description">Aristotle's comprehensive inquiry into the nature of the good life, virtue, and human flourishing (eudaimonia). This work introduces the doctrine of the golden mean, explores moral and intellectual virtues, and examines friendship, pleasure, and the contemplative life as paths to happiness.</p>
+     <div class="book-themes"><span class="theme-tag">Ethics</span> <span class="theme-tag">Virtue</span> <span class="theme-tag">Happiness</span>
+     </div>
+    </article>
+    <article class="book-card">
+     <div class="book-spine">
+      🌌
+     </div>
+     <h3>Being and Time</h3>
+     <p class="book-author">Martin Heidegger</p>
+     <p class="book-year">Published 1927</p>
+     <p class="book-description">A groundbreaking existential and phenomenological investigation into the meaning of Being. Heidegger explores human existence (Dasein), temporality, authenticity, and our relationship with death. This work profoundly influenced 20th-century philosophy and continues to shape discussions of existence and consciousness.</p>
+     <div class="book-themes"><span class="theme-tag">Existentialism</span> <span class="theme-tag">Phenomenology</span> <span class="theme-tag">Ontology</span>
+     </div>
+    </article>
+    <article class="book-card">
+     <div class="book-spine">
+      🎭
+     </div>
+     <h3>Beyond Good and Evil</h3>
+     <p class="book-author">Friedrich Nietzsche</p>
+     <p class="book-year">Published 1886</p>
+     <p class="book-description">A radical critique of traditional morality and philosophy, challenging conventional notions of truth, religion, and ethics. Nietzsche introduces concepts like the will to power and perspectivism, calling for a revaluation of all values and the creation of new meaning beyond traditional moral frameworks.</p>
+     <div class="book-themes"><span class="theme-tag">Moral Philosophy</span> <span class="theme-tag">Critique</span> <span class="theme-tag">Nihilism</span>
+     </div>
+    </article>
+    <article class="book-card">
+     <div class="book-spine">
+      🧠
+     </div>
+     <h3>Critique of Pure Reason</h3>
+     <p class="book-author">Immanuel Kant</p>
+     <p class="book-year">Published 1781</p>
+     <p class="book-description">Kant's monumental work attempting to reconcile rationalism and empiricism by examining the limits and capabilities of human reason. He introduces his revolutionary "Copernican Revolution" in philosophy, arguing that our minds actively structure experience and that we can never know things-in-themselves.</p>
+     <div class="book-themes"><span class="theme-tag">Epistemology</span> <span class="theme-tag">Metaphysics</span> <span class="theme-tag">Reason</span>
+     </div>
+    </article>
+   </div>
+  </section><!-- Philosophers Section -->
+  <section id="thinkers" class="philosophers-section">
+   <h2 class="section-title">Great Philosophers</h2>
+   <p class="section-subtitle">Visionary thinkers whose ideas continue to illuminate the human condition</p>
+   <div class="philosophers-grid">
+    <article class="philosopher-card">
+     <div class="philosopher-header">
+      <div class="philosopher-portrait">
+       🎓
+      </div>
+      <h3>Socrates</h3>
+      <p class="philosopher-dates">469-399 BCE</p>
+     </div>
+     <div class="philosopher-body">
+      <p class="philosopher-title">"The Father of Western Philosophy"</p>
+      <p class="philosopher-bio">Socrates revolutionized philosophy by shifting focus from natural philosophy to ethics and epistemology. Through his dialectical method of questioning, he sought to expose contradictions in thought and lead people toward wisdom and virtue. Despite writing nothing himself, his influence through Plato's dialogues shaped all subsequent Western philosophy.</p>
+      <div class="philosopher-quote">
+       I know that I know nothing. This awareness of one's own ignorance is the beginning of wisdom.
+      </div>
+      <div class="philosopher-contributions">
+       <h4>Key Contributions:</h4>
+       <ul class="contributions-list">
+        <li>The Socratic Method of inquiry through dialogue</li>
+        <li>The examined life as the path to virtue</li>
+        <li>The priority of ethical questions in philosophy</li>
+        <li>The concept that virtue is knowledge</li>
+       </ul>
+      </div>
+     </div>
+    </article>
+    <article class="philosopher-card">
+     <div class="philosopher-header">
+      <div class="philosopher-portrait">
+       📚
+      </div>
+      <h3>Confucius</h3>
+      <p class="philosopher-dates">551-479 BCE</p>
+     </div>
+     <div class="philosopher-body">
+      <p class="philosopher-title">"The Great Sage of China"</p>
+      <p class="philosopher-bio">Confucius developed a comprehensive ethical and political philosophy emphasizing personal morality, correct social relationships, justice, and sincerity. His teachings on ren (benevolence), li (proper conduct), and filial piety became the foundation of East Asian culture and continue to influence billions today.</p>
+      <div class="philosopher-quote">
+       It does not matter how slowly you go as long as you do not stop. The journey of a thousand miles begins with a single step.
+      </div>
+      <div class="philosopher-contributions">
+       <h4>Key Contributions:</h4>
+       <ul class="contributions-list">
+        <li>The concept of Ren (humaneness and benevolence)</li>
+        <li>The importance of education and self-cultivation</li>
+        <li>The rectification of names and social harmony</li>
+        <li>The five cardinal relationships in society</li>
+       </ul>
+      </div>
+     </div>
+    </article>
+    <article class="philosopher-card">
+     <div class="philosopher-header">
+      <div class="philosopher-portrait">
+       🌟
+      </div>
+      <h3>Simone de Beauvoir</h3>
+      <p class="philosopher-dates">1908-1986 CE</p>
+     </div>
+     <div class="philosopher-body">
+      <p class="philosopher-title">"Pioneer of Feminist Philosophy"</p>
+      <p class="philosopher-bio">De Beauvoir made groundbreaking contributions to existentialism, feminism, and ethics. Her seminal work "The Second Sex" analyzed women's oppression and challenged the notion of the "eternal feminine," arguing that "one is not born, but rather becomes, a woman." She explored freedom, ambiguity, and the ethics of authentic existence.</p>
+      <div class="philosopher-quote">
+       One is not born, but rather becomes, a woman. No biological, psychological, or economic fate determines the figure that the human female presents in society.
+      </div>
+      <div class="philosopher-contributions">
+       <h4>Key Contributions:</h4>
+       <ul class="contributions-list">
+        <li>Analysis of women's oppression and otherness</li>
+        <li>The ethics of ambiguity in existentialism</li>
+        <li>The social construction of gender</li>
+        <li>Authentic freedom and reciprocal recognition</li>
+       </ul>
+      </div>
+     </div>
+    </article>
+   </div>
+  </section><!-- Concepts Section -->
+  <section id="concepts" class="concepts-section">
+   <h2 class="section-title">Fundamental Concepts</h2>
+   <p class="section-subtitle">Core ideas that form the building blocks of philosophical inquiry</p>
+   <div class="concepts-grid">
+    <article class="concept-card">
+     <div class="concept-symbol">
+      🎭
+     </div>
+     <h3>The Allegory of the Cave</h3>
+     <p class="concept-definition">Plato's famous allegory illustrates the difference between the world of appearances and the world of reality. Prisoners chained in a cave see only shadows on the wall, mistaking them for reality. When freed and exposed to sunlight (truth), they realize the shadows were mere illusions. This represents the philosopher's journey from ignorance to enlightenment.</p>
+     <div class="concept-example"><strong>Philosophical Significance:</strong>
+      <p>This allegory explores epistemology (theory of knowledge), the nature of reality, and the role of education in liberating minds from ignorance and false beliefs.</p>
+     </div>
+    </article>
+    <article class="concept-card">
+     <div class="concept-symbol">
+      ⚖️
+     </div>
+     <h3>Categorical Imperative</h3>
+     <p class="concept-definition">Kant's fundamental principle of morality states that one should "act only according to that maxim whereby you can at the same time will that it should become a universal law." This means that moral actions are those we would want everyone to perform in similar circumstances, regardless of personal desires or consequences.</p>
+     <div class="concept-example"><strong>Philosophical Significance:</strong>
+      <p>This concept establishes an objective basis for morality grounded in reason rather than emotion or consequence, emphasizing duty and universal moral laws.</p>
+     </div>
+    </article>
+    <article class="concept-card">
+     <div class="concept-symbol">
+      🌊
+     </div>
+     <h3>Eternal Return</h3>
+     <p class="concept-definition">Nietzsche's thought experiment asks: what if you had to live your life over and over again, eternally, in exactly the same way? Would you embrace this fate or despair? This concept challenges us to live in such a way that we would joyfully accept infinite repetition of our existence, affirming life in its entirety.</p>
+     <div class="concept-example"><strong>Philosophical Significance:</strong>
+      <p>The eternal return tests our commitment to life-affirmation and authenticity, serving as a measure of whether we truly embrace existence and our choices.</p>
+     </div>
+    </article>
+    <article class="concept-card">
+     <div class="concept-symbol">
+      💭
+     </div>
+     <h3>Cogito Ergo Sum</h3>
+     <p class="concept-definition">Descartes' famous proposition "I think, therefore I am" establishes the certainty of one's own existence through the act of thinking. Even if an evil demon deceived us about everything else, the very act of doubting proves that we exist as thinking beings. This became the foundation of modern philosophy's turn to the subject.</p>
+     <div class="concept-example"><strong>Philosophical Significance:</strong>
+      <p>This principle establishes an indubitable foundation for knowledge and marks the beginning of modern epistemology and the philosophy of mind.</p>
+     </div>
+    </article>
+    <article class="concept-card">
+     <div class="concept-symbol">
+      ☯️
+     </div>
+     <h3>Wu Wei (Effortless Action)</h3>
+     <p class="concept-definition">A central Taoist concept meaning "non-doing" or "effortless action." It doesn't mean inaction, but rather acting in harmony with the natural flow of things, without force or struggle. Like water flowing around obstacles, wu wei is about responding spontaneously and naturally to circumstances without imposing artificial will.</p>
+     <div class="concept-example"><strong>Philosophical Significance:</strong>
+      <p>Wu wei teaches that the most effective action often comes from alignment with nature rather than forceful intervention, offering an alternative to Western activism.</p>
+     </div>
+    </article>
+    <article class="concept-card">
+     <div class="concept-symbol">
+      🔄
+     </div>
+     <h3>Dialectic</h3>
+     <p class="concept-definition">A method of philosophical argument involving contradiction and reconciliation. In Hegel's formulation, thesis and antithesis are resolved in synthesis, which becomes a new thesis. This process drives historical progress and the development of ideas, as each stage of thought contains and transcends what came before.</p>
+     <div class="concept-example"><strong>Philosophical Significance:</strong>
+      <p>The dialectic provides a framework for understanding change, progress, and the resolution of contradictions in thought, history, and society.</p>
+     </div>
+    </article>
+   </div>
+  </section><!-- Timeline Section -->
+  <section id="timeline" class="timeline-section">
+   <h2 class="section-title">History of Philosophy</h2>
+   <p class="section-subtitle">A journey through the major periods and developments in philosophical thought</p>
+   <div class="timeline">
+    <div class="timeline-item">
+     <div class="timeline-marker"></div>
+     <div class="timeline-content">
+      <p class="timeline-date">6th-5th Century BCE</p>
+      <h3 class="timeline-title">Pre-Socratic Philosophy</h3>
+      <p class="timeline-description">The earliest Greek philosophers sought natural explanations for phenomena. Thales, Heraclitus, and Parmenides explored fundamental questions about the nature of reality, change, and being, laying groundwork for all subsequent Western philosophy.</p>
+     </div>
+    </div>
+    <div class="timeline-item">
+     <div class="timeline-marker"></div>
+     <div class="timeline-content">
+      <p class="timeline-date">5th-4th Century BCE</p>
+      <h3 class="timeline-title">Classical Greek Philosophy</h3>
+      <p class="timeline-description">The golden age of philosophy with Socrates, Plato, and Aristotle. Focus shifted to ethics, epistemology, and systematic philosophy. These thinkers established many fundamental concepts and methods still used today.</p>
+     </div>
+    </div>
+    <div class="timeline-item">
+     <div class="timeline-marker"></div>
+     <div class="timeline-content">
+      <p class="timeline-date">3rd Century BCE - 3rd Century CE</p>
+      <h3 class="timeline-title">Hellenistic Philosophy</h3>
+      <p class="timeline-description">Stoicism, Epicureanism, and Skepticism emerged, emphasizing practical wisdom and personal ethics. These schools focused on achieving tranquility and living well in an uncertain world.</p>
+     </div>
+    </div>
+    <div class="timeline-item">
+     <div class="timeline-marker"></div>
+     <div class="timeline-content">
+      <p class="timeline-date">5th-15th Century CE</p>
+      <h3 class="timeline-title">Medieval Philosophy</h3>
+      <p class="timeline-description">Philosophy merged with theology in both Islamic and Christian traditions. Thinkers like Avicenna, Aquinas, and Maimonides attempted to reconcile faith with reason, synthesizing ancient philosophy with religious doctrine.</p>
+     </div>
+    </div>
+    <div class="timeline-item">
+     <div class="timeline-marker"></div>
+     <div class="timeline-content">
+      <p class="timeline-date">15th-17th Century</p>
+      <h3 class="timeline-title">Renaissance &amp; Early Modern</h3>
+      <p class="timeline-description">Humanistic revival and scientific revolution transformed philosophy. Descartes, Spinoza, and Leibniz developed rationalist systems, while Locke and Hume championed empiricism, setting stage for Enlightenment.</p>
+     </div>
+    </div>
+    <div class="timeline-item">
+     <div class="timeline-marker"></div>
+     <div class="timeline-content">
+      <p class="timeline-date">18th Century</p>
+      <h3 class="timeline-title">The Enlightenment</h3>
+      <p class="timeline-description">Age of reason emphasized rational thought, science, and progress. Kant's critical philosophy attempted to synthesize rationalism and empiricism. Political philosophy flourished with theories of rights, democracy, and social contract.</p>
+     </div>
+    </div>
+    <div class="timeline-item">
+     <div class="timeline-marker"></div>
+     <div class="timeline-content">
+      <p class="timeline-date">19th Century</p>
+      <h3 class="timeline-title">German Idealism &amp; Romanticism</h3>
+      <p class="timeline-description">Hegel's absolute idealism, Schopenhauer's pessimism, and Nietzsche's radical critique challenged traditional metaphysics and morality. Marx applied dialectical thinking to history and society.</p>
+     </div>
+    </div>
+    <div class="timeline-item">
+     <div class="timeline-marker"></div>
+     <div class="timeline-content">
+      <p class="timeline-date">20th Century</p>
+      <h3 class="timeline-title">Modern Philosophy</h3>
+      <p class="timeline-description">Diverse movements emerged: analytic philosophy, phenomenology, existentialism, pragmatism, and postmodernism. Philosophy became increasingly specialized while also engaging with science, language, and social issues.</p>
+     </div>
+    </div>
+    <div class="timeline-item">
+     <div class="timeline-marker"></div>
+     <div class="timeline-content">
+      <p class="timeline-date">21st Century</p>
+      <h3 class="timeline-title">Contemporary Philosophy</h3>
+      <p class="timeline-description">Current philosophy addresses consciousness, artificial intelligence, environmental ethics, and social justice. Cross-cultural dialogue and interdisciplinary approaches characterize contemporary philosophical inquiry.</p>
+     </div>
+    </div>
+   </div>
+  </section><!-- Reading List Section -->
+  <section id="reading" class="reading-section">
+   <h2 class="section-title">Curated Reading Lists</h2>
+   <p class="section-subtitle">Organized pathways through philosophical literature for different interests</p>
+   <div class="reading-categories">
+    <article class="category-card"><span class="category-icon">🌱</span>
+     <h3>Beginners' Journey</h3>
+     <ul class="book-list">
+      <li>
+       <div class="book-list-content"><strong>The Problems of Philosophy</strong> <em>Bertrand Russell</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>Sophie's World</strong> <em>Jostein Gaarder</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>The Consolations of Philosophy</strong> <em>Alain de Botton</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>Think: A Compelling Introduction</strong> <em>Simon Blackburn</em>
+       </div></li>
+     </ul>
+    </article>
+    <article class="category-card"><span class="category-icon">⚖️</span>
+     <h3>Ethics &amp; Morality</h3>
+     <ul class="book-list">
+      <li>
+       <div class="book-list-content"><strong>Groundwork for Metaphysics</strong> <em>Immanuel Kant</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>Utilitarianism</strong> <em>John Stuart Mill</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>A Theory of Justice</strong> <em>John Rawls</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>After Virtue</strong> <em>Alasdair MacIntyre</em>
+       </div></li>
+     </ul>
+    </article>
+    <article class="category-card"><span class="category-icon">🌌</span>
+     <h3>Existentialism</h3>
+     <ul class="book-list">
+      <li>
+       <div class="book-list-content"><strong>Being and Nothingness</strong> <em>Jean-Paul Sartre</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>The Myth of Sisyphus</strong> <em>Albert Camus</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>The Sickness Unto Death</strong> <em>Søren Kierkegaard</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>The Ethics of Ambiguity</strong> <em>Simone de Beauvoir</em>
+       </div></li>
+     </ul>
+    </article>
+    <article class="category-card"><span class="category-icon">🏛️</span>
+     <h3>Political Philosophy</h3>
+     <ul class="book-list">
+      <li>
+       <div class="book-list-content"><strong>The Social Contract</strong> <em>Jean-Jacques Rousseau</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>Leviathan</strong> <em>Thomas Hobbes</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>On Liberty</strong> <em>John Stuart Mill</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>The Communist Manifesto</strong> <em>Karl Marx &amp; Friedrich Engels</em>
+       </div></li>
+     </ul>
+    </article>
+    <article class="category-card"><span class="category-icon">🧠</span>
+     <h3>Mind &amp; Consciousness</h3>
+     <ul class="book-list">
+      <li>
+       <div class="book-list-content"><strong>Consciousness Explained</strong> <em>Daniel Dennett</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>The Concept of Mind</strong> <em>Gilbert Ryle</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>Philosophical Investigations</strong> <em>Ludwig Wittgenstein</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>The Conscious Mind</strong> <em>David Chalmers</em>
+       </div></li>
+     </ul>
+    </article>
+    <article class="category-card"><span class="category-icon">☯️</span>
+     <h3>Eastern Philosophy</h3>
+     <ul class="book-list">
+      <li>
+       <div class="book-list-content"><strong>Tao Te Ching</strong> <em>Lao Tzu</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>The Dhammapada</strong> <em>Buddhist Scripture</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>The Analects</strong> <em>Confucius</em>
+       </div></li>
+      <li>
+       <div class="book-list-content"><strong>The Bhagavad Gita</strong> <em>Hindu Scripture</em>
+       </div></li>
+     </ul>
+    </article>
+   </div>
+  </section><!-- Footer -->
+  <footer>
+   <div class="footer-content">
+    <div class="footer-about">
+     <h3>PHILOSOPHIA</h3>
+     <p>A comprehensive resource dedicated to exploring the profound questions of human existence through the lens of philosophical inquiry. We believe that philosophy is not merely an academic discipline but a vital practice for living an examined, meaningful life.</p>
+     <div class="footer-quote">
+      "Wonder is the beginning of wisdom" — Socrates
+     </div>
+    </div>
+    <div class="footer-section">
+     <h4>Explore</h4>
+     <ul class="footer-links">
+      <li><a href="#schools">Philosophy Schools</a></li>
+      <li><a href="#books">Essential Books</a></li>
+      <li><a href="#thinkers">Great Thinkers</a></li>
+      <li><a href="#concepts">Key Concepts</a></li>
+     </ul>
+    </div>
+    <div class="footer-section">
+     <h4>Learn</h4>
+     <ul class="footer-links">
+      <li><a href="#timeline">Historical Timeline</a></li>
+      <li><a href="#reading">Reading Lists</a></li>
+      <li><a href="#home">Study Guides</a></li>
+      <li><a href="#home">Discussion Forum</a></li>
+     </ul>
+    </div>
+    <div class="footer-section">
+     <h4>Resources</h4>
+     <ul class="footer-links">
+      <li><a href="#home">Philosophy Blog</a></li>
+      <li><a href="#home">Video Lectures</a></li>
+      <li><a href="#home">Recommended Courses</a></li>
+      <li><a href="#home">Newsletter</a></li>
+     </ul>
+    </div>
+   </div>
+   <div class="footer-bottom">
+    <p>© 2024 Philosophia Library. Dedicated to the pursuit of wisdom and the examined life.</p>
+    <p>All philosophical texts and teachings presented are for educational purposes and intellectual enrichment.</p>
+   </div>
+  </footer>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9a4bed3b17559741',t:'MTc2NDE4Njc1MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
